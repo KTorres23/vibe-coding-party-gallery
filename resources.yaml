@@ -1,206 +1,333 @@
+- id: 1796191985124
+  category: agents
+  categoryName: agents
+  title: Orkas
+  author: Orkas
+  url: https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_ecologyresources
+  description: >-
+    Local-first desktop workspace that runs supported coding agents such as
+    Claude Code and Codex against a project folder. For a citizen-science
+    workshop, a participant could place a public or synthetic observation CSV
+    and a starter project in a folder, ask a supported agent to draft a small
+    chart, then inspect the code and compare totals to the CSV before sharing
+    it. The workshop example is a suggested use case. Submitted on behalf of the
+    Orkas promotion campaign. The public MIT source is at
+    https://github.com/Orkas-AI/Orkas.
+  tags:
+    - AI coding agents
+    - desktop
+    - open-source
 - id: 1
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "Dan Morris' Vibe Coding Parties & Template"
-  author: "Dan Morris / LILA Science"
-  url: "https://lila.science/vibe-coding-parties"
-  description: "The foundational guide and starter repository template that pioneered vibe coding parties for AI and ecology. Used as the framework for our monthly virtual parties."
-  tags: ["Template", "Foundational", "LILA Science", "Guide"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: Dan Morris' Vibe Coding Parties & Template
+  author: Dan Morris / LILA Science
+  url: https://lila.science/vibe-coding-parties
+  description: >-
+    The foundational guide and starter repository template that pioneered vibe
+    coding parties for AI and ecology. Used as the framework for our monthly
+    virtual parties.
+  tags:
+    - Template
+    - Foundational
+    - LILA Science
+    - Guide
 - id: 2
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "Claude & Anthropic Artifacts"
-  author: "Anthropic"
-  url: "https://claude.ai"
-  description: "Excellent LLM interface with real-time web artifact rendering, ideal for vibe coding interactive HTML/JS ecology visualizers."
-  tags: ["LLM", "Artifacts", "Frontend", "Claude"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: Claude & Anthropic Artifacts
+  author: Anthropic
+  url: https://claude.ai
+  description: >-
+    Excellent LLM interface with real-time web artifact rendering, ideal for
+    vibe coding interactive HTML/JS ecology visualizers.
+  tags:
+    - LLM
+    - Artifacts
+    - Frontend
+    - Claude
 - id: 3
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "ChatGPT (GPT-4o & Sites)"
-  author: "OpenAI"
-  url: "https://chatgpt.com"
-  description: "Multimodal AI assistant capable of writing code, analyzing ecology data tables, and creating hosted web pages directly."
-  tags: ["LLM", "Multimodal", "Code Generation", "ChatGPT"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: ChatGPT (GPT-4o & Sites)
+  author: OpenAI
+  url: https://chatgpt.com
+  description: >-
+    Multimodal AI assistant capable of writing code, analyzing ecology data
+    tables, and creating hosted web pages directly.
+  tags:
+    - LLM
+    - Multimodal
+    - Code Generation
+    - ChatGPT
 - id: 4
-  category: "ides"
-  categoryName: "IDEs & Coding Environments"
-  title: "Cursor IDE"
-  author: "Anysphere"
-  url: "https://cursor.com"
-  description: "AI-first code editor built on VS Code. Features inline codebase edits, multi-file code generation, and direct prompt execution."
-  tags: ["IDE", "AI-First", "VS Code"]
-
+  category: ides
+  categoryName: IDEs & Coding Environments
+  title: Cursor IDE
+  author: Anysphere
+  url: https://cursor.com
+  description: >-
+    AI-first code editor built on VS Code. Features inline codebase edits,
+    multi-file code generation, and direct prompt execution.
+  tags:
+    - IDE
+    - AI-First
+    - VS Code
 - id: 5
-  category: "ides"
-  categoryName: "IDEs & Coding Environments"
-  title: "Positron IDE"
-  author: "Posit (RStudio team)"
-  url: "https://positron.posit.co"
-  description: "Next-generation data science IDE for R and Python, perfect for ecologists working with spatial data and statistical models."
-  tags: ["IDE", "R & Python", "Data Science"]
-
+  category: ides
+  categoryName: IDEs & Coding Environments
+  title: Positron IDE
+  author: Posit (RStudio team)
+  url: https://positron.posit.co
+  description: >-
+    Next-generation data science IDE for R and Python, perfect for ecologists
+    working with spatial data and statistical models.
+  tags:
+    - IDE
+    - R & Python
+    - Data Science
 - id: 6
-  category: "eco_apis"
-  categoryName: "Ecological Datasets & APIs"
-  title: "iNaturalist API & Open Data"
-  author: "iNaturalist"
-  url: "https://api.inaturalist.org/v1/docs/"
-  description: "RESTful API providing access to millions of community biodiversity observations, photo URLs, taxonomic trees, and identification histories."
-  tags: ["API", "Biodiversity", "Citizen Science"]
-
+  category: eco_apis
+  categoryName: Ecological Datasets & APIs
+  title: iNaturalist API & Open Data
+  author: iNaturalist
+  url: https://api.inaturalist.org/v1/docs/
+  description: >-
+    RESTful API providing access to millions of community biodiversity
+    observations, photo URLs, taxonomic trees, and identification histories.
+  tags:
+    - API
+    - Biodiversity
+    - Citizen Science
 - id: 7
-  category: "eco_apis"
-  categoryName: "Ecological Datasets & APIs"
-  title: "GBIF (Global Biodiversity Information Facility) API"
-  author: "GBIF"
-  url: "https://www.gbif.org/developer/summary"
-  description: "Global backbone network providing open access to hundreds of millions of species occurrence records, maps, and taxonomy."
-  tags: ["API", "Geospatial", "Species Occurrences"]
-
+  category: eco_apis
+  categoryName: Ecological Datasets & APIs
+  title: GBIF (Global Biodiversity Information Facility) API
+  author: GBIF
+  url: https://www.gbif.org/developer/summary
+  description: >-
+    Global backbone network providing open access to hundreds of millions of
+    species occurrence records, maps, and taxonomy.
+  tags:
+    - API
+    - Geospatial
+    - Species Occurrences
 - id: 8
-  category: "eco_apis"
-  categoryName: "Ecological Datasets & APIs"
-  title: "Movebank Animal Tracking Database"
-  author: "Max Planck Institute"
-  url: "https://www.movebank.org/"
-  description: "Free online infrastructure for animal movement data. Great for building movement visualizers and wildlife tracking tools."
-  tags: ["Telemetry", "Movement", "Wildlife"]
-
+  category: eco_apis
+  categoryName: Ecological Datasets & APIs
+  title: Movebank Animal Tracking Database
+  author: Max Planck Institute
+  url: https://www.movebank.org/
+  description: >-
+    Free online infrastructure for animal movement data. Great for building
+    movement visualizers and wildlife tracking tools.
+  tags:
+    - Telemetry
+    - Movement
+    - Wildlife
 - id: 9
-  category: "community"
-  categoryName: "Community & Conservation Tech"
-  title: "WILDLABS Conservation Tech Community"
-  author: "WILDLABS"
-  url: "https://wildlabs.net/"
-  description: "The global central hub for conservation technology, connecting field biologists, hardware engineers, and AI developers."
-  tags: ["Community", "Conservation Tech", "Network"]
-
+  category: community
+  categoryName: Community & Conservation Tech
+  title: WILDLABS Conservation Tech Community
+  author: WILDLABS
+  url: https://wildlabs.net/
+  description: >-
+    The global central hub for conservation technology, connecting field
+    biologists, hardware engineers, and AI developers.
+  tags:
+    - Community
+    - Conservation Tech
+    - Network
 - id: 10
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "Ollama Desktop (Local Models)"
-  author: "Ollama Team"
-  url: "https://ollama.com"
-  description: "Run open-source LLMs (Llama 3.2, Qwen 2.5, DeepSeek R1) locally on your Mac/Windows laptop 100% offline with zero data leaving your machine."
-  tags: ["Local AI", "Offline", "Privacy", "LLM"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: Ollama Desktop (Local Models)
+  author: Ollama Team
+  url: https://ollama.com
+  description: >-
+    Run open-source LLMs (Llama 3.2, Qwen 2.5, DeepSeek R1) locally on your
+    Mac/Windows laptop 100% offline with zero data leaving your machine.
+  tags:
+    - Local AI
+    - Offline
+    - Privacy
+    - LLM
 - id: 11
-  category: "ides"
-  categoryName: "IDEs & Coding Environments"
-  title: "chattr for RStudio"
-  author: "mlverse / Posit"
-  url: "https://mlverse.github.io/chattr/"
-  description: "Seamless RStudio package that adds an interactive AI chat pane connected to local Ollama models or cloud APIs directly inside RStudio."
-  tags: ["RStudio", "R Package", "Local AI", "Data Science"]
-
+  category: ides
+  categoryName: IDEs & Coding Environments
+  title: chattr for RStudio
+  author: mlverse / Posit
+  url: https://mlverse.github.io/chattr/
+  description: >-
+    Seamless RStudio package that adds an interactive AI chat pane connected to
+    local Ollama models or cloud APIs directly inside RStudio.
+  tags:
+    - RStudio
+    - R Package
+    - Local AI
+    - Data Science
 - id: 12
-  category: "ides"
-  categoryName: "IDEs & Coding Environments"
-  title: "ellmer R Package"
-  author: "Tidyverse / Posit"
-  url: "https://ellmer.tidyverse.org/"
-  description: "Official R package by the Tidyverse team for executing structured prompts and calling LLM APIs (Anthropic, OpenAI, Gemini) directly from R scripts."
-  tags: ["RStudio", "R Package", "API", "Tidyverse"]
-
+  category: ides
+  categoryName: IDEs & Coding Environments
+  title: ellmer R Package
+  author: Tidyverse / Posit
+  url: https://ellmer.tidyverse.org/
+  description: >-
+    Official R package by the Tidyverse team for executing structured prompts
+    and calling LLM APIs (Anthropic, OpenAI, Gemini) directly from R scripts.
+  tags:
+    - RStudio
+    - R Package
+    - API
+    - Tidyverse
 - id: 13
-  category: "ides"
-  categoryName: "IDEs & Coding Environments"
-  title: "Continue.dev Extension"
-  author: "Continue Dev"
-  url: "https://continue.dev"
-  description: "Leading open-source AI code assistant for VS Code and JetBrains, connecting your editor to local Ollama or cloud models."
-  tags: ["VS Code", "Open Source", "Extension", "IDE"]
-
+  category: ides
+  categoryName: IDEs & Coding Environments
+  title: Continue.dev Extension
+  author: Continue Dev
+  url: https://continue.dev
+  description: >-
+    Leading open-source AI code assistant for VS Code and JetBrains, connecting
+    your editor to local Ollama or cloud models.
+  tags:
+    - VS Code
+    - Open Source
+    - Extension
+    - IDE
 - id: 14
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "Compound Engineering Plugin"
-  author: "Every Inc"
-  url: "https://github.com/everyinc/compound-engineering-plugin"
-  description: "Framework and plugin to help with agent structuring, brain dumping, and managing complex vibe coding projects."
-  tags: ["Agents", "Structuring", "Brain Dump", "Plugin"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: Compound Engineering Plugin
+  author: Every Inc
+  url: https://github.com/everyinc/compound-engineering-plugin
+  description: >-
+    Framework and plugin to help with agent structuring, brain dumping, and
+    managing complex vibe coding projects.
+  tags:
+    - Agents
+    - Structuring
+    - Brain Dump
+    - Plugin
 - id: 15
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "Freeflow (Wispr Flow Alternative)"
-  author: "Zach Latta"
-  url: "https://github.com/zachlatta/freeflow"
-  description: "Open-source voice-to-text dictation tool for rapid voice brain-dumping and prompt drafting without manual typing."
-  tags: ["Voice AI", "Brain Dump", "Open Source", "Productivity"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: Freeflow (Wispr Flow Alternative)
+  author: Zach Latta
+  url: https://github.com/zachlatta/freeflow
+  description: >-
+    Open-source voice-to-text dictation tool for rapid voice brain-dumping and
+    prompt drafting without manual typing.
+  tags:
+    - Voice AI
+    - Brain Dump
+    - Open Source
+    - Productivity
 - id: 16
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "AI Hero Images Guide"
-  author: "Dan Morris (agentmorris)"
-  url: "https://github.com/agentmorris/hero-images"
-  description: "Examples, prompt engineering strategies, and workflows for generating striking AI hero images for web apps and projects."
-  tags: ["Prompting", "Design", "Hero Images", "Guide"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: AI Hero Images Guide
+  author: Dan Morris (agentmorris)
+  url: https://github.com/agentmorris/hero-images
+  description: >-
+    Examples, prompt engineering strategies, and workflows for generating
+    striking AI hero images for web apps and projects.
+  tags:
+    - Prompting
+    - Design
+    - Hero Images
+    - Guide
 - id: 17
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "Creating ChatGPT Sites"
-  author: "OpenAI"
-  url: "https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites"
-  description: "Official guide on building and deploying instant hosted web applications directly using ChatGPT prompt instructions."
-  tags: ["ChatGPT", "Web Apps", "No-Code", "Guide"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: Creating ChatGPT Sites
+  author: OpenAI
+  url: https://help.openai.com/en/articles/20001339-creating-and-managing-chatgpt-sites
+  description: >-
+    Official guide on building and deploying instant hosted web applications
+    directly using ChatGPT prompt instructions.
+  tags:
+    - ChatGPT
+    - Web Apps
+    - No-Code
+    - Guide
 - id: 18
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "Caveman Prompt Simplifier 🗿"
-  author: "Caveman Team"
-  url: "https://caveman.so/"
-  description: "Simplify your prompts to slash token consumption, save API credits, and reduce the environmental & energy footprint of LLM queries!"
-  tags: ["Prompting", "Eco-Friendly", "Token Savings", "Utility"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: Caveman Prompt Simplifier 🗿
+  author: Caveman Team
+  url: https://caveman.so/
+  description: >-
+    Simplify your prompts to slash token consumption, save API credits, and
+    reduce the environmental & energy footprint of LLM queries!
+  tags:
+    - Prompting
+    - Eco-Friendly
+    - Token Savings
+    - Utility
 - id: 19
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "Firstmate"
-  author: "Kun Chen"
-  url: "https://github.com/kunchenguid/firstmate"
-  description: "An AI pair programmer assistant designed to streamline vibe coding workflows and repository exploration."
-  tags: ["Pair Programming", "AI Assistant", "Dev Tool"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: Firstmate
+  author: Kun Chen
+  url: https://github.com/kunchenguid/firstmate
+  description: >-
+    An AI pair programmer assistant designed to streamline vibe coding workflows
+    and repository exploration.
+  tags:
+    - Pair Programming
+    - AI Assistant
+    - Dev Tool
 - id: 20
-  category: "templates"
-  categoryName: "Starter Templates & Guides"
-  title: "Claude Superpowers"
-  author: "Obra"
-  url: "https://github.com/obra/superpowers"
-  description: "A rich collection of system prompts, capabilities, and workflows that unlock advanced agentic coding skills in Claude."
-  tags: ["Claude", "System Prompts", "Agentic Coding"]
-
+  category: templates
+  categoryName: Starter Templates & Guides
+  title: Claude Superpowers
+  author: Obra
+  url: https://github.com/obra/superpowers
+  description: >-
+    A rich collection of system prompts, capabilities, and workflows that unlock
+    advanced agentic coding skills in Claude.
+  tags:
+    - Claude
+    - System Prompts
+    - Agentic Coding
 - id: 21
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "GitHub Copilot Student Developer Pack"
-  author: "GitHub"
-  url: "https://education.github.com/pack"
-  description: "100% free access to GitHub Copilot for verified students, academic researchers, and educators with .edu email addresses."
-  tags: ["Student Pack", ".edu", "Free Cloud", "Copilot"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: GitHub Copilot Student Developer Pack
+  author: GitHub
+  url: https://education.github.com/pack
+  description: >-
+    100% free access to GitHub Copilot for verified students, academic
+    researchers, and educators with .edu email addresses.
+  tags:
+    - Student Pack
+    - .edu
+    - Free Cloud
+    - Copilot
 - id: 22
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "Google Gemini"
-  author: "Google"
-  url: "https://gemini.google.com"
-  description: "Multimodal AI assistant with massive context windows, ideal for analyzing long scientific papers, codebase repos, and ecological dataset tables."
-  tags: ["Gemini", "Multimodal", "Large Context", "LLM"]
-
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: Google Gemini
+  author: Google
+  url: https://gemini.google.com
+  description: >-
+    Multimodal AI assistant with massive context windows, ideal for analyzing
+    long scientific papers, codebase repos, and ecological dataset tables.
+  tags:
+    - Gemini
+    - Multimodal
+    - Large Context
+    - LLM
 - id: 23
-  category: "agents"
-  categoryName: "AI Assistants & Agents"
-  title: "DeepSeek AI"
-  author: "DeepSeek"
-  url: "https://www.deepseek.com"
-  description: "Open-weights reasoning (R1) and code generation models offering state-of-the-art performance for local and API-based vibe coding."
-  tags: ["Reasoning", "Open Weights", "Coding LLM"]
+  category: agents
+  categoryName: AI Assistants & Agents
+  title: DeepSeek AI
+  author: DeepSeek
+  url: https://www.deepseek.com
+  description: >-
+    Open-weights reasoning (R1) and code generation models offering
+    state-of-the-art performance for local and API-based vibe coding.
+  tags:
+    - Reasoning
+    - Open Weights
+    - Coding LLM
